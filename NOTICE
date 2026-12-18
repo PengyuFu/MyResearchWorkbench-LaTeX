@@ -1,0 +1,41 @@
+MyResearchWorkbench LaTeX 0.2.0  ·  Windows x64
+授权边界与第三方声明  |  Scope and third-party notices
+© 2026 Pengyu Fu, to the extent of original rights only.
+Contact  fpy19941225@163.com
+
+01  本版范围  /  Scope
+
+本版为独立 LaTeX 写作工具。新增专有部分的邀请试用条款和数据处理说明见 LICENSE。用户自己的稿件、数据及合法成果不因使用本软件而转让。历史发行中已授予的权利不变。凡本版复用的、先前以 MRW-NC-1.0 许可发布的同一原创作品，仍按对应条款处理。旧版专有执行模块的许可不替代本版条款。
+This is the standalone LaTeX writing edition. LICENSE covers the new proprietary portions and describes data handling. No rights in user manuscripts or data are assigned. Prior grants for identical works are preserved, including MRW-NC-1.0 where applicable. The earlier proprietary runtime licence is not this edition’s licence.
+
+MRW-NC-1.0  ·  ThirdParty/PriorRights
+https://github.com/PengyuFu/MyResearchWorkbench/blob/v0.12.0/LICENSE
+https://github.com/PengyuFu/MyResearchWorkbench/blob/v0.12.0/LICENSE-SCOPE.md
+
+02  运行组件  /  Runtime components
+
+DeepSeek Harness 的原有 MIT 部分见 ThirdParty/DeepSeek-Harness.txt。另有授权的原创部分与第三方部分仍按各自条款使用。本版使用其中的界面组件，用户无需安装完整 Harness。
+Original MIT portions of DeepSeek Harness retain their terms in ThirdParty/DeepSeek-Harness.txt. Other original and third-party rights remain separate. The complete Harness is not required.
+
+本版集成的前端与运行模块清单见 ThirdParty/THIRD_PARTY.txt，逐包原文见对应子目录。另附构建保留的注释、字体声明和 PDF.js 子组件原始通知。组件名称和图标属于相应权利人，不表示其对本产品背书。
+ThirdParty/THIRD_PARTY.txt lists bundled application packages. Their original terms are in the indicated directories. Retained bundle comments, font notices and PDF.js asset credits are included separately. Names and marks remain with their respective owners. No endorsement is implied.
+
+• Electron 44.7.0 / Chromium 152.0.7977.130. See LICENSE.electron.txt and LICENSES.chromium.html in the installation folder. The Windows executable has application-specific name, icon and version resources. The application is the separate resources/app.asar.
+• React, CodeMirror, Tiptap, MathLive and other application dependencies. See ThirdParty for authors, individual grants and disclaimers.
+• PDF.js (pdfjs-dist 6.3.289, Apache-2.0) is bundled for local PDF preview. The application bundle is minified. The worker is distributed separately. Subcomponent notices for CMaps, fonts and the included decoding helpers are under ThirdParty/PDFjs. The original Liberation Sans 1.x files in that package are omitted and replaced by unmodified Liberation Sans 2.1.5 font files under the SIL OFL 1.1. The optional QuickJS scripting assets are omitted.
+• KaTeX font software in the rendering and MathLive assets is covered by its own SIL OFL 1.1 terms, including the reserved names, separately from the libraries' MIT code licences. See ThirdParty/Fonts.
+• The original Electron ffmpeg.dll is a separate, replaceable shared library. FFmpeg is licensed under the GNU Lesser General Public License version 2.1 or later as applicable. See ThirdParty/ElectronFFmpeg for the original terms. You may modify and replace covered components and debug those modifications under their respective licences. The proprietary terms do not restrict these rights.
+
+03  对应材料  /  Source availability
+
+本版发行附件 MRW-LaTeX-0.2.0-ThirdParty-Sources.zip 提供与所附二进制对应的 Electron 源码、Chromium 的 FFmpeg 源码、补丁、许可及构建与替换说明，不含本软件的专有工程。请从同一发行页面获取。如需协助获取对应材料，请注明软件版本和平台，通过本页所列邮箱联系。
+MRW-LaTeX-0.2.0-ThirdParty-Sources.zip is a companion on the same release page. It includes the matching Electron and Chromium FFmpeg source snapshots, patch and build inputs, licence files and replacement instructions. It does not contain the private application project. Contact the address above with the version and platform for help obtaining covered sources.
+
+Electron     https://github.com/electron/electron/tree/61f55c4ce540416b3e43f75f6c0f125d22e5e908
+Chromium     https://chromium.googlesource.com/chromium/src/+/refs/tags/152.0.7977.130/
+FFmpeg       https://chromium.googlesource.com/chromium/third_party/ffmpeg/+/2b68d2babae73714846961fb0ee47e3b3d2e39a9/
+PDF.js       https://github.com/mozilla/pdf.js
+Liberation   https://github.com/liberation-fonts/liberation-fonts/tree/2.1.5
+
+MiKTeX、TeX Live、宏包管理器、第三方模型和 API 均为外部可选服务或工具，未随安装包交付。TeX 生成 PDF 时需要用户自行安装的排版环境。
+MiKTeX, TeX Live, package managers, third-party models and API services are external and not distributed in the installer. Local PDF generation requires a TeX installation.

@@ -1,0 +1,55 @@
+MyResearchWorkbench LaTeX 0.2.0
+邀请试用许可与隐私说明  |  Invitation-only evaluation licence and privacy notice
+Windows x64  ·  2026-12-18  ·  文本版本 / Terms version 1.0
+
+© 2026 Pengyu Fu. All rights reserved in the proprietary original portions only.
+许可方及授权联系 / Licensor and contact
+Pengyu Fu  ·  fpy19941225@163.com
+
+简体中文
+
+一  适用范围
+
+本许可仅覆盖 Pengyu Fu 有权许可并随本版提供的专有原创部分，包括独立写作窗口的新增实现、首次使用引导、专有返修运行逻辑和新增安装程序。仅交付其可运行形式。本次交付不包含项目工程源码，也不授予取得未公开源码的权利。
+
+本许可不限制第三方组件或已合法取得的既有权利。DeepSeek Harness 的原 MIT 部分及其他第三方作品按各自许可使用。已经按 MRW-NC-1.0 公开的对应原创代码继续按原条款授权。此前已依 MIT 或其他条款取得的授权保持有效。详见随附的 NOTICE、ThirdParty 中的原始许可、Electron 许可及 Chromium 组件声明。如有冲突，以对应第三方许可、既有授权及适用法律的强制性规定为准。
+
+二  获准使用
+
+受许可方邀请的试用者可以免费、非独占地在本人控制的 Windows 设备上安装、运行本版并作必要备份，用于非商业评估、个人学习、教学、非商业科研及论文写作。获邀机构仅限邀请范围内的人员使用。用户仅凭获得下载链接不自动取得邀请。该授权不可转让或再许可。
+
+未经 Pengyu Fu 事先书面许可，不得将上述专有部分用于商业经营、付费代写、付费托管、对外收费服务、销售、出租或向他人分发、镜像、集成或再许可。请保留相关版权与许可声明。正常工资、奖学金或发表论文本身不自动构成商业利用。上述限制不影响适用法律规定的权利、第三方许可允许的修改、替换、调试或再分发，也不妨碍为调试这些组件的修改而进行的必要逆向工程。
+
+三  用户成果与责任
+
+用户保留对其论文、数据和其他成果依法享有的权利。试用者应有权处理所用材料并遵守保密约定。使用前请备份稿件，只打开可信工程。提交论文前请人工核对引文、公式、模型建议、变更标记和导出文件。本版按现状提供，在适用法律允许的范围内不保证无错误、适用于特定目的或产生特定研究结果。任何不可依法排除的责任不受影响。超出许可范围的使用应当停止。
+
+四  数据与可选服务
+
+编辑和本地排版无需本软件账户。稿件、导出的 PDF 和返修记录保存在本机工程目录。设置、示例、会话、草稿、待审提案及排版缓存存放在 %APPDATA%\MRW-LaTeX。API 密钥由 Windows 本机加密存储，其他本地内容并未统一加密。卸载保留稿件和用户数据。先备份，再按需清理个人目录。清除密钥或会话可使用应用内按钮。
+
+AI 可跳过。选择模型并发送请求后，所选接口会收到认证信息（如已配置）、写作指令、当前问题、文件相对路径、选区以及至多十条近期非本地操作消息。未被识别为本地操作的输入在已配置模型时也可能发送。普通会话不自动上传整个工程或附件。发送前请确认有权向该服务提供相关内容，尤其是未公开的手稿及审稿意见。服务商的条款、留存政策和费用独立适用。打开安装或宏包指南将访问外部网站。TeX 发行版及其更新受各自条款约束。
+
+English
+
+1  Scope
+
+These terms cover only the proprietary original portions of this build that Pengyu Fu is entitled to license. They include new standalone writing UI code, onboarding, proprietary revision logic and the new installer, supplied in executable form. This distribution does not include the project's development sources or grant a right to unpublished source code.
+
+Third-party and pre-existing rights are preserved. The original MIT portions of DeepSeek Harness and other third-party works retain their own terms. Previously published original code covered by MRW-NC-1.0 retains that licence. Prior valid MIT or other grants remain in effect. See NOTICE, the ThirdParty folder, the Electron licence and the Chromium credits. Applicable third-party licences, existing grants and mandatory law prevail in case of conflict.
+
+2  Permission
+
+Invited testers may install, run and make necessary backup copies of this version on Windows devices under their control, free of charge and on a non-exclusive basis, for noncommercial evaluation, personal study, teaching, noncommercial research and manuscript writing. Institutional use is limited to the invited participants. Access to a download link alone does not constitute an invitation. This grant is non-transferable and non-sublicensable.
+
+Prior written permission from Pengyu Fu is required to use the proprietary portions for commercial operations, paid writing, hosting for a fee or other paid services, or to sell, rent, redistribute, mirror, integrate for delivery to others or sublicense them. Retain copyright and licence notices. A salary, scholarship or journal publication alone does not make use commercial. These restrictions do not curtail statutory rights, rights to modify, replace, debug or redistribute third-party components under their licences, or reverse engineering needed to debug modifications to those components.
+
+3  Research materials
+
+Users retain their rights in their papers, data and other output. Use only authorised content and respect confidentiality. Back up your work, open trusted projects only and check references, equations, model suggestions, change markings and exports before submission. The software is provided as is, without a guarantee of fitness, error-free operation or research outcomes to the extent permitted by law. Mandatory liability is unaffected. Use outside the grant must cease.
+
+4  Data and optional services
+
+Local editing and typesetting require no application account. Project files, exported PDFs and revision records stay in the project folder. Settings, examples, conversations, drafts, proposals and build caches reside in %APPDATA%\MRW-LaTeX. Windows protects saved API keys locally. Other local data is not uniformly encrypted. Uninstalling preserves user data. Back up before manual removal. The app can clear a key or a conversation.
+
+AI is optional. When you send a request to a configured endpoint, it receives authentication if configured, writing instructions, your message, relative file path, selection and up to ten recent non-local messages. Unrecognised commands can also be sent when a model is configured. Chat does not automatically upload a whole project or attachments. Check permission before sharing confidential manuscripts or reviews. Provider terms, retention and charges apply separately. Installation and package help links open external sites. TeX distributions and their updates are governed by their own terms.
